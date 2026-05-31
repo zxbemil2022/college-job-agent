@@ -1,0 +1,29 @@
+# 环境配置（含 API Key）
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 上传文件
+uploads/
+
+# 数据库
+*.db
+*.sqlite3
+chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
